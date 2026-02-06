@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Cat Project</title>
+    <style>
+
+        .image-container{
+            display: flex;
+            flex-direction: column;
+        }
+        .bulb{
+            height: 200px;
+            width: 200px;
+        }
+
+        .cat{
+            height: 250px;
+            width: 250px;
+        }
+        .h1{
+            display: flex;
+            flex-direction: column;
+            justify-content:center ;
+            align-items: center;
+            height: 100vh;
+            background-color: black;
+            gap: 30px;
+        }
+
+       
+    </style>
+</head>
+<body>
+
+  <div class="h1">
+    <div class="image-container">
+        <img class="bulb" id="bulbid" src="https://thumbs.dreamstime.com/b/two-isolated-vintage-style-glowing-light-bulbs-one-unfocused-two-isolated-vintage-style-glowing-light-bulbs-one-unfocused-105588701.jpg" alt="Bulb image">
+        <img class="cat"  id="catid" src="https://media.istockphoto.com/id/1388926925/photo/close-up-of-striped-gray-stray-cat-looking-up-on-a-black-background.jpg?s=612x612&w=0&k=20&c=is7MrFV6HEx5Q2eG2EkhHgordVLsQxYfaKHP4ZMfcsA=" alt="Cat image">
+    </div>
+       <br>
+    <div>
+        <button onclick="bulbon()" style="background-color: green; padding:10px; border-radius:20px;">Bulb On</button>
+        <button onclick="bulboff()" style="background-color: #f00707; padding:10px; border-radius:20px;">Bulb Off</button>
+    </div>
+    </div>  
+
+
+    <script>
+        let bulbimage=document.getElementById("bulbid");
+        console.log("bulbimage");
+        let catimage= document.getElementById("catid");
+        console.log("catimage"); 
+
+
+        function bulbon(){
+           // console.log("bulbon");
+            bulbimage.src="https://thumbs.dreamstime.com/b/two-isolated-vintage-style-glowing-light-bulbs-one-unfocused-two-isolated-vintage-style-glowing-light-bulbs-one-unfocused-105588701.jpg";
+            catimage.src="https://media.istockphoto.com/id/1388926925/photo/close-up-of-striped-gray-stray-cat-looking-up-on-a-black-background.jpg?s=612x612&w=0&k=20&c=is7MrFV6HEx5Q2eG2EkhHgordVLsQxYfaKHP4ZMfcsA=";
+        }
+
+        function bulboff(){
+             console.log=("bulboff");
+        bulbimage.src="https://media.istockphoto.com/id/523616495/photo/light-bulb.jpg?s=612x612&w=0&k=20&c=pjv-wWMBRNvnE5G68k5CWe6id34gkvxkMleizCj1AYM=";
+        catimage.src="https://media.istockphoto.com/id/1675256712/vector/black-panther-eyes-background-wild-cat-animal-face.jpg?s=612x612&w=0&k=20&c=ag1Y0jo4dVf4japmXtDKftPpoyxv6pjpyrkBRE5aCmY=";
+        }
+ 
+    </script>
+ 
+</body>
+</html>
